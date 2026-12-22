@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="popup.css">
+<title>FNAF Camera</title>
+</head>
+<body>
+<header><div class="eyebrow">FAZBEAR'S FRIGHT</div><h1>CAMERA SYSTEM</h1><p>Image feed replacement</p></header>
+<section class="preview-wrap"><canvas id="preview" width="640" height="360"></canvas><span id="status">CAMERA OFFLINE</span></section>
+<label class="upload">＋ SELECT IMAGES<input id="files" type="file" accept="image/*" multiple></label>
+<div class="row"><span id="count">0 images loaded</span><button id="clear" class="secondary">CLEAR</button></div>
+<label class="field">SWITCH INTERVAL <span id="seconds">3s</span>
+<input id="interval" type="range" min="1" max="10" value="3">
+</label>
+<button id="toggle" class="primary" disabled>ENABLE CAMERA EFFECT</button>
+<p class="note">Works on browser-based calls in this tab. Reload the call page after enabling. Chrome extensions cannot create a Windows-wide virtual webcam.</p>
+<script src="popup.js"></script>
+</body></html>
