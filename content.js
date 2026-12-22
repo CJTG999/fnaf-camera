@@ -59,6 +59,6 @@ async function installFnafCamera() {
     });
   } catch (e) { console.debug("FNAF Camera injection skipped", e); }
 }
-async function getTabId() { return (await chrome.tabs.getCurrent()).id; }
+async function getTabId() { const tabs = await chrome.tabs.query({ active: true, currentWindow: true }); return tabs[0]?.id; }
 installFnafCamera();
 chrome.storage.onChanged.addListener(() => installFnafCamera());
