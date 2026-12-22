@@ -1,10 +1,11 @@
 {
   "manifest_version": 3,
   "name": "FNAF Camera",
-  "version": "1.0.0",
-  "description": "Replace your browser camera feed with a randomly cycling image slideshow.",
+  "version": "1.1.0",
+  "description": "Replace compatible browser camera feeds with a looping video or still-image feed.",
   "permissions": [
     "storage",
+    "unlimitedStorage",
     "activeTab",
     "scripting"
   ],
