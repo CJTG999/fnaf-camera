@@ -1,0 +1,20 @@
+name: Build Chrome Extension ZIP
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package extension
+        run: |
+          mkdir -p dist
+          zip -r dist/fnaf-camera-chrome.zip manifest.json popup.html popup.css popup.js content.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fnaf-camera-chrome-extension
+          path: dist/fnaf-camera-chrome.zip
